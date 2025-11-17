@@ -371,16 +371,12 @@ Messages logged with `type = "debug"`:
 
 ## Related Modules
 
-- `Main.Core.Task.Default.camera/server.cs` - Camera server task
-- `Main.Core.Task.Default.Pi/WS.cs` - Pi device WebSocket server
-- `Main.Core.Task.Default.camera.result/photo.cs` - Photo processing
-- `Main.Core.Model.Default.pi/` - Device data models
+- `server.cs` - Camera server task
+- `WS.cs` - Pi device WebSocket server
 
 ## Authors
-
 Copyright (c) 2025 Yevgen Kotukh, Vlad Sentiakov
 
 ## Version
 
 Part of 3D Kharakternyk Photography System
-.NET Framework 4.7.2
